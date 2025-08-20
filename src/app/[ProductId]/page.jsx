@@ -66,17 +66,11 @@ const Page = () => {
         {"<- Back"}
       </button>
       <div className="ml-[40px] mt-[50px] mb-[50px]">
-        <a
-          href="http://localhost:3000/"
-          className="text-gray-600 hover:text-black"
-        >
+        <a href="/" className="text-gray-600 hover:text-black">
           home
         </a>{" "}
         {"/"}{" "}
-        <a
-          href="http://localhost:3000/products"
-          className="text-gray-600 hover:text-black"
-        >
+        <a href="/products" className="text-gray-600 hover:text-black">
           products
         </a>{" "}
         {"/"} <b>{product.title}</b>
